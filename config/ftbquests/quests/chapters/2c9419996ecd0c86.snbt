@@ -10,40 +10,40 @@
 	id: "2C9419996ECD0C86"
 	images: [
 		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default01 – 06    亲手做第一根   →"
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default01 – 06    手动装配与寻址   →"
 			color: 16764006
 			height: 0.69d
 			id: "575B2DA31B274543"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 6.62d
+			width: 6.9d
 			x: 0.0d
 			y: -6.85d
 		}
 		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default←   07 – 12    让仓库认出机器"
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default←   07 – 12    主网与工厂地基"
 			color: 5636095
 			height: 0.69d
 			id: "53615DB44051D117"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 6.62d
+			width: 6.9d
 			x: 0.0d
-			y: -3.35d
+			y: -3.3499999999999996d
 		}
 		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default13 – 18    给工厂装上电脑   →"
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default13 – 18    组装控制器并开机   →"
 			color: 10870527
-			height: 0.69d
+			height: 0.56d
 			id: "40BECB36A866A700"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 6.62d
+			width: 6.9d
 			x: 0.0d
-			y: 0.1499999999999999d
+			y: 0.52d
 		}
 		{
 			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default←   19 – 24    在终端订第二根"
@@ -53,9 +53,9 @@
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 6.62d
+			width: 6.9d
 			x: 0.0d
-			y: 3.65d
+			y: 3.6500000000000004d
 		}
 		{
 			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default随手查"
@@ -66,116 +66,260 @@
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
 			width: 2.1d
-			x: 8.5d
+			x: 11.3d
 			y: -6.85d
 		}
 		{
 			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default开工清单"
 			color: 16768409
-			height: 0.58d
+			height: 0.49d
 			id: "49747219204C61F6"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 2.6d
-			x: 8.5d
-			y: -4.55d
+			width: 1.85d
+			x: 8.0d
+			y: -4.52d
 		}
 		{
 			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default设备离线"
 			color: 16768409
-			height: 0.58d
+			height: 0.49d
 			id: "558A391C7408C52F"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 2.6d
-			x: 8.5d
-			y: -1.05d
+			width: 1.85d
+			x: 10.2d
+			y: -4.52d
 		}
 		{
 			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default开机报错"
 			color: 16768409
-			height: 0.58d
+			height: 0.49d
 			id: "6454241694A49776"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 2.6d
-			x: 8.5d
-			y: 2.45d
+			width: 1.85d
+			x: 12.4d
+			y: -4.52d
 		}
 		{
 			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default订单卡住"
 			color: 16768409
-			height: 0.58d
+			height: 0.49d
 			id: "45CF6A4956626725"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 2.6d
-			x: 8.5d
-			y: 5.95d
+			width: 1.85d
+			x: 14.6d
+			y: -4.52d
 		}
 		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default选修    第一单之后"
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default25 – 29    自己写一道工序   →"
 			color: 13089535
 			height: 0.69d
 			id: "2BE5A4EC88D5C1D4"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 4.8d
+			width: 6.9d
 			x: 0.0d
 			y: 7.15d
 		}
 		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default自动做卡"
-			color: 13089535
-			height: 0.52d
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default↑ A   熔炉自动化"
+			color: 16768409
+			height: 0.59d
 			id: "2866D942A0A7449B"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 2.42d
-			x: -4.5d
-			y: 9.5d
+			width: 3.65d
+			x: -8.0d
+			y: -3.35d
 		}
 		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default远程看单"
-			color: 13089535
-			height: 0.52d
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultB    地址保留与远程访问   →"
+			color: 5636095
+			height: 0.65d
 			id: "3A70C88C1EC62BCE"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 2.42d
-			x: -1.5d
-			y: 9.5d
+			width: 5.9d
+			x: 11.3d
+			y: 3.82d
 		}
 		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default扩大厂房"
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultC    虚拟池与算力   →"
 			color: 13089535
-			height: 0.52d
+			height: 0.65d
 			id: "4C7D5AB270CC4B38"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 2.42d
-			x: 1.5d
-			y: 9.5d
+			width: 4.65d
+			x: 13.25d
+			y: 7.15d
 		}
 		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default建弱电室"
-			color: 13089535
-			height: 0.52d
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultD    工业车间与模拟生产"
+			color: 16755903
+			height: 0.65d
 			id: "241E1F95A20C772E"
 			image: ""
 			quest_enhance_exclude_from_box_selection: 0b
 			rotation: 0.0d
-			width: 2.42d
-			x: 4.5d
-			y: 9.5d
+			width: 5.55d
+			x: 11.3d
+			y: -3.35d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultA1  接线"
+			color: 16768409
+			height: 0.46d
+			id: "28064C32EB28FC24"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.65d
+			x: -9.65d
+			y: 5.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultA2  试烧"
+			color: 16768409
+			height: 0.46d
+			id: "4554C38DB786C9EB"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.65d
+			x: -9.65d
+			y: 1.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:defaultA3  接单"
+			color: 16768409
+			height: 0.46d
+			id: "4ECBCC2172AB3D6A"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.65d
+			x: -9.65d
+			y: -2.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default扩建"
+			color: 16755903
+			height: 0.46d
+			id: "5EC44F93233ADA2B"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.78d
+			x: 8.0d
+			y: 2.47d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default弱电室"
+			color: 16755903
+			height: 0.46d
+			id: "6779A657A5FA2186"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.78d
+			x: 10.2d
+			y: 2.47d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default序列装配"
+			color: 16755903
+			height: 0.46d
+			id: "48E81BF0CA2F64E0"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.78d
+			x: 8.1d
+			y: -1.65d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default模拟合成"
+			color: 16755903
+			height: 0.46d
+			id: "36B9AF29409186E4"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.78d
+			x: 12.4d
+			y: -1.45d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default模拟处理"
+			color: 16755903
+			height: 0.46d
+			id: "33FFBD4A34EC61AE"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.78d
+			x: 12.4d
+			y: 2.87d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default求解器"
+			color: 16755903
+			height: 0.46d
+			id: "3102EFB94066C438"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.78d
+			x: 14.6d
+			y: -0.37d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default事先声明"
+			color: 16768409
+			height: 0.55d
+			id: "31D928FF8568B5F0"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 2.1d
+			x: -8.0d
+			y: -6.85d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default10A  交换机"
+			color: 5636095
+			height: 0.45d
+			id: "020049FE2F37FB86"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 2.18d
+			x: -2.82d
+			y: -0.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default10B  路由器"
+			color: 5636095
+			height: 0.45d
+			id: "0A40662194E98D38"
+			image: ""
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 2.18d
+			x: 2.82d
+			y: -0.5d
 		}
 	]
 	order_index: 11
@@ -187,7 +331,7 @@
 		{
 			dependencies: ["539026C4983ED9E5"]
 			icon: {
-				id: "minecraft:lightning_rod"
+				id: "pigmeecraft:pigmee_fumo"
 			}
 			id: "3C31A7A33A99271F"
 			quest_enhance_disable_scroll_paging: false
@@ -363,6 +507,52 @@
 			]
 			x: -1.0d
 			y: -2.0d
+		}
+		{
+			dependencies: ["7415172B13276262"]
+			icon: {
+				id: "ifn:network_switch"
+			}
+			id: "5E330462FA735911"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "0A93C9675907B80B"
+					item: { count: 1, id: "ifn:network_switch" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "635E304B022E1ADC"
+					type: "checkmark"
+				}
+			]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5E330462FA735911"]
+			icon: {
+				id: "ifn:network_router_l3"
+			}
+			id: "5C92D02ACC754B6D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "5B889FB8D9A4B322"
+					item: { count: 1, id: "ifn:network_router_l3" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6A6655E6052E869F"
+					type: "checkmark"
+				}
+			]
+			x: 1.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["7415172B13276262"]
@@ -637,6 +827,423 @@
 			y: 5.0d
 		}
 		{
+			dependencies: ["6B9296DD776E7ABF"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "3A4FA8EAFC64695A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "629E3FEFB2DEF13B"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3A4FA8EAFC64695A"]
+			icon: {
+				id: "ae2:printed_silicon"
+			}
+			id: "4E454B685B9A9736"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4C78CF5509FA1945"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4E454B685B9A9736"]
+			icon: {
+				id: "ifn:memory_card_1k"
+			}
+			id: "1D9768CA15A2EB5B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1515F8DCE1DA60F2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1D9768CA15A2EB5B"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "41FEDF3F1E42AB48"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5870A8DB3431E2B0"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["41FEDF3F1E42AB48"]
+			icon: {
+				id: "ifn:memory_card_4k"
+			}
+			id: "7D0A44A38F51F02E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [
+				{
+					id: "2D03E8169FA54B6B"
+					item: { count: 1, id: "ifn:memory_card_4k" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5B0FBBBE4FAF6291"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6B9296DD776E7ABF"]
+			icon: {
+				id: "minecraft:furnace"
+			}
+			id: "2FFDB92F3C17E21F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "6D11BA0554F117D7"
+					item: { count: 1, id: "minecraft:furnace" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0C05490A881F610D"
+					type: "checkmark"
+				}
+			]
+			x: -8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2FFDB92F3C17E21F"]
+			icon: {
+				id: "minecraft:sand"
+			}
+			id: "2D15CAE02E8357DD"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01138DD6258D38E3"
+				type: "checkmark"
+			}]
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2D15CAE02E8357DD"]
+			icon: {
+				id: "minecraft:glass"
+			}
+			id: "084C9D0AA30AB970"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.18d
+			tasks: [
+				{
+					id: "7D47DEEE21C1ECD6"
+					item: { count: 1, id: "minecraft:glass" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "21CC7972C7F7B02B"
+					type: "checkmark"
+				}
+			]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["613972A621C8284C"]
+			icon: {
+				id: "ifn:network_tool"
+			}
+			id: "33C894A923472CD4"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6998844C6D8F3A2E"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["33C894A923472CD4"]
+			icon: {
+				id: "ifn:sequence_certus"
+			}
+			id: "3664D81F2278637A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "4D4ECB3EEFCFA82B"
+					item: { count: 1, id: "ifn:sequence_certus" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1E91CD1BCE12F413"
+					type: "checkmark"
+				}
+			]
+			x: 10.2d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3664D81F2278637A"]
+			icon: {
+				id: "ifn:wireless_terminal"
+			}
+			id: "216B2677A8179048"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3DFD9DE4B9D0F30F"
+				type: "checkmark"
+			}]
+			x: 12.4d
+			y: 5.0d
+		}
+		{
+			dependencies: ["216B2677A8179048"]
+			icon: {
+				id: "ifn:network_dns"
+			}
+			id: "1CCF222D8CCA1077"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.18d
+			tasks: [
+				{
+					id: "4FBC19CEEF4537A2"
+					item: { count: 1, id: "ifn:network_dns" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "60BD8E2D0ECDE152"
+					type: "checkmark"
+				}
+			]
+			x: 14.6d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3664D81F2278637A"]
+			icon: {
+				id: "ifn:pool_parallel"
+			}
+			id: "43FDABCD85CF1B1D"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "229E6EB31C8B0D35"
+				type: "checkmark"
+			}]
+			x: 10.2d
+			y: 8.5d
+		}
+		{
+			dependencies: ["43FDABCD85CF1B1D"]
+			icon: {
+				id: "ifn:pool_controller"
+			}
+			id: "271064BD00D0AA4B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "4C8DF1D1056094F5"
+					item: { count: 1, id: "ifn:pool_controller" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "05EF2FF8651889C5"
+					item: { count: 1, id: "ifn:pool_connector" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2B82942FCA524D1E"
+					type: "checkmark"
+				}
+			]
+			x: 12.4d
+			y: 8.5d
+		}
+		{
+			dependencies: ["271064BD00D0AA4B"]
+			icon: {
+				id: "ifn:pool_connector"
+			}
+			id: "0DE9C498AEB93196"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.18d
+			tasks: [
+				{
+					id: "3B706F9D87AA5E5F"
+					item: { count: 1, id: "ae2:1k_crafting_storage" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0B7089EC8F99174A"
+					type: "checkmark"
+				}
+			]
+			x: 14.6d
+			y: 8.5d
+		}
+		{
+			dependencies: ["21B0BD1847B17C90"]
+			icon: {
+				id: "ifn:factory_floor"
+			}
+			id: "6167736E5E5BEB91"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "39F8F11A283451C0"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6167736E5E5BEB91"]
+			icon: {
+				id: "ifn:network_room_controller"
+			}
+			id: "23F7F8D7C2E93D12"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "680344AF398496FA"
+				type: "checkmark"
+			}]
+			x: 10.2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["23F7F8D7C2E93D12"]
+			icon: {
+				id: "ifn:crafting_workshop_controller"
+			}
+			id: "2BF98EBE5D805642"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "50D1EF8D4627D412"
+					item: { count: 1, id: "ifn:crafting_workshop_controller" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "280CCCF087C8F549"
+					item: { count: 1, id: "ae2:molecular_assembler" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7A178DA9110D9DB5"
+					type: "checkmark"
+				}
+			]
+			x: 10.2d
+			y: -1.65d
+		}
+		{
+			dependencies: ["23F7F8D7C2E93D12"]
+			icon: {
+				id: "ifn:simulated_crafting_controller"
+			}
+			id: "58B65D663A710F6B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "2B1CE8E6ADDFB081"
+					item: { count: 1, id: "ifn:simulated_crafting_controller" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6551DE7ABF23C49E"
+					type: "checkmark"
+				}
+			]
+			x: 12.4d
+			y: -0.4d
+		}
+		{
+			dependencies: ["23F7F8D7C2E93D12"]
+			icon: {
+				id: "ifn:simulated_processing_controller"
+			}
+			id: "140446E1E2DA52E1"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "11AC5F86C14B6B2B"
+					item: { count: 1, id: "ifn:simulated_processing_controller" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0F52AB781D5554B7"
+					type: "checkmark"
+				}
+			]
+			x: 12.4d
+			y: 1.95d
+		}
+		{
+			dependencies: [
+				"58B65D663A710F6B"
+				"140446E1E2DA52E1"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "ifn:display_panel"
+			}
+			id: "41CB15AA7538F96B"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.18d
+			tasks: [{
+				id: "7811AA5670357E64"
+				type: "checkmark"
+			}]
+			x: 14.6d
+			y: 0.75d
+		}
+		{
 			icon: {
 				id: "minecraft:chest"
 			}
@@ -649,7 +1256,7 @@
 				id: "2ADE5DF8243DD7BC"
 				type: "checkmark"
 			}]
-			x: 8.5d
+			x: 8.0d
 			y: -5.5d
 		}
 		{
@@ -665,8 +1272,8 @@
 				id: "4B21656696977731"
 				type: "checkmark"
 			}]
-			x: 8.5d
-			y: -2.0d
+			x: 10.2d
+			y: -5.5d
 		}
 		{
 			icon: {
@@ -681,8 +1288,8 @@
 				id: "3DD9A67C18B3FC64"
 				type: "checkmark"
 			}]
-			x: 8.5d
-			y: 1.5d
+			x: 12.4d
+			y: -5.5d
 		}
 		{
 			icon: {
@@ -697,72 +1304,8 @@
 				id: "693D15D70772F5BB"
 				type: "checkmark"
 			}]
-			x: 8.5d
-			y: 5.0d
-		}
-		{
-			dependencies: ["6B9296DD776E7ABF"]
-			hide_dependency_lines: true
-			icon: {
-				id: "ifn:memory_card_1k"
-			}
-			id: "1D9768CA15A2EB5B"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1515F8DCE1DA60F2"
-				type: "checkmark"
-			}]
-			x: -4.5d
-			y: 8.5d
-		}
-		{
-			dependencies: ["6B9296DD776E7ABF"]
-			hide_dependency_lines: true
-			icon: {
-				id: "ifn:wireless_terminal"
-			}
-			id: "216B2677A8179048"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3DFD9DE4B9D0F30F"
-				type: "checkmark"
-			}]
-			x: -1.5d
-			y: 8.5d
-		}
-		{
-			dependencies: ["6B9296DD776E7ABF"]
-			hide_dependency_lines: true
-			icon: {
-				id: "ifn:factory_floor"
-			}
-			id: "6167736E5E5BEB91"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "39F8F11A283451C0"
-				type: "checkmark"
-			}]
-			x: 1.5d
-			y: 8.5d
-		}
-		{
-			dependencies: ["6B9296DD776E7ABF"]
-			hide_dependency_lines: true
-			icon: {
-				id: "ifn:network_room_controller"
-			}
-			id: "23F7F8D7C2E93D12"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "680344AF398496FA"
-				type: "checkmark"
-			}]
-			x: 4.5d
-			y: 8.5d
+			x: 14.6d
+			y: -5.5d
 		}
 		{
 			id: "539026C4983ED9E5"
