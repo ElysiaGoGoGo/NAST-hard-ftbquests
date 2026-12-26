@@ -10,6 +10,7 @@
 	chapter.22B44425B421F2A5.title: "RTS building"
 	chapter.28AE6783A6D5612A.title: "AE2水晶科技"
 	chapter.2A20DEADAFB44D40.title: "通用机械附属"
+	chapter.2C9419996ECD0C86.title: "集成工厂网络"
 	chapter.2CF4CA3741709C77.title: "存储"
 	chapter.2D273C7502D70175.title: "自动采矿"
 	chapter.2EE8D1C2DB1E4952.title: "大前期引导"
@@ -48,6 +49,13 @@
 	quest.003E78A42990C883.quest_desc: ["比me超大接口更厉害！"]
 	quest.0043DF3EFD9C7B2E.title: "再处理机"
 	quest.00671C390F7269D5.quest_desc: ["注意看卡上的提示"]
+	quest.0081972B19C3514D.quest_desc: [
+		"做出&b网络调配工具&r。配方里的“地址配置器”只是零件，还要继续合成。"
+		"主手拿工具，按住 &eShift 滚动滚轮&r，直到提示里写着&b IP 配置&r。"
+		"先不用填数字。下一步要做的机器会帮你给其余设备自动发号。"
+	]
+	quest.0081972B19C3514D.quest_subtitle: "这把工具先记住号码，再把它交给机器。"
+	quest.0081972B19C3514D.title: "05  准备一把调配工具"
 	quest.008A78FED0994712.quest_desc: [
 		"欢迎游玩新时代科技！"
 		""
@@ -123,8 +131,30 @@
 	quest.09C767EBB40DCB2C.quest_desc: ["大量存储&2&o&l用尽的核废料&r&r&r"]
 	quest.09CB7C9CB4B4C073.quest_desc: ["启动有点困难，产量也巨大"]
 	quest.0A2DE37A1C0EDF46.title: "铂矿锤兑换"
+	quest.0A72CC1126A8755C.quest_desc: [
+		"下面这条命令把系统自带的避雷针做法复制到 B 盘，文件取名为 rod.loom。整行复制，别漏掉中间的空格。"
+		"{\"text\":\"cp /os/lib/sequence.loom /data/rod.loom\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"cp /os/lib/sequence.loom /data/rod.loom\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"再读一遍副本。"
+		"{\"text\":\"cat /data/rod.loom\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"cat /data/rod.loom\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"看到 &bcopper_ingot&r 和 &bredstone&r 了吗？它们就是刚才手动放进去的铜锭和红石粉。提示文件已存在时，先查看内容，不用反复复制。"
+	]
+	quest.0A72CC1126A8755C.quest_subtitle: "工厂已经带了一份避雷针示例。"
+	quest.0A72CC1126A8755C.title: "20  把现成的做法抄一份"
 	quest.0A9C633D01330ED0.quest_desc: ["无限的水，圆石和熔岩"]
 	quest.0AAA39630881518D.quest_desc: ["可存储无限单种类的元件"]
+	quest.0AD6890080821BCC.quest_desc: [
+		"&b下层，先远后近，每行从左往右。&r"
+		"远　路由器　输入仓　输出仓　工厂 DHCP"
+		"近　机壳　　驱动器　内存槽　机壳"
+		"&b上层，正对着下层再摆两排。&r"
+		"远　机壳　　面板　　面板　　机壳"
+		"近　机壳　　机壳　　机壳　　机壳"
+		""
+		"驱动器和内存槽开口朝你，各留一格空气。两块面板朝北。等顶盖拼成一幅图。"
+		"没拼上就右键面板看报错坐标。背包里指向面板长按 &bG&r 可以转动分层图。"
+	]
+	quest.0AD6890080821BCC.quest_subtitle: "站在地板南边，面朝北。第一行摆在最远的一排。"
+	quest.0AD6890080821BCC.title: "16  照着四行摆好"
 	quest.0AFEDB65F28B795F.quest_desc: ["可存储任意63种类型，包括流体，物品，化学品，闪电，FE，灵魂"]
 	quest.0B3CB49730001092.quest_desc: ["{image:ftbquests:textures/picture/etl.png width:200 height:100 align:center}"]
 	quest.0B6A1423CBAF6A6C.quest_desc: ["顾名思义，镜像，用于堆量"]
@@ -148,6 +178,13 @@
 	quest.0BF949FD4673F945.quest_desc: ["可存储FE能量"]
 	quest.0C43C86CD11E80C0.quest_desc: ["mek机器的核心"]
 	quest.0C971980DDA513A1.quest_desc: ["可以查找自然生物群系"]
+	quest.0CCE84BA9D83DF97.quest_desc: [
+		"在工作台做一台 &bMEDHCP 服务器&r。它负责给接进来的设备发号码。先把它放在背包里。"
+		"建议一共做 &e2 台&r。一台留在外面的 ME 网络上，另一台在第 13 步做成工厂里的零件。"
+		"本章把接着 ME 终端和仓库的那套线叫&b主网&r。已经有正常发号的主网，可以沿用原来的设置，别再放第二台。"
+	]
+	quest.0CCE84BA9D83DF97.quest_subtitle: "先做 MEDHCP 服务器，等第 08 步再给它号码。"
+	quest.0CCE84BA9D83DF97.title: "06  谁来自动发号？"
 	quest.0CD97BD8100F3D10.quest_desc: [
 		"可以无线传输FE和频道的机器(前提是你的网络里有FE"
 		"不要用于传输频道有严重bug"
@@ -161,6 +198,14 @@
 		"&l&o&5喜报!我们找到了营养液独家供应商!"
 	]
 	quest.0E0BA0F5C1D93853.quest_desc: ["万象合金炉的多方快版本 使用太初洞见之杖shift+右键可一键搭建"]
+	quest.0ECA6FBD9A38F663.quest_desc: [
+		"在工厂面板执行下面这行，告诉 ME “这里能用铜锭和红石粉做避雷针”。"
+		"{\"text\":\"run /data/rod.loom publish\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"run /data/rod.loom publish\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"现在打开 ME 终端，切到显示可合成物品，搜索&e避雷针&r。看得到它就成功了，先别下单。"
+		"机器这会儿应该是安静的。发布只是把它加进清单，下一单才会开始投料。以后改过文件，要重新发布。"
+	]
+	quest.0ECA6FBD9A38F663.quest_subtitle: "发布一次，之后就能从 ME 终端点单。"
+	quest.0ECA6FBD9A38F663.title: "22  让 ME 知道工厂会做什么"
 	quest.0F184A79A691DDAD.quest_desc: [
 		"前期简单的发电 通用机械具体内容:"
 		"{\"text\":\"基础的发电机\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"764917EEC7ED08C7/1\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -253,6 +298,18 @@
 	]
 	quest.1D2D984BE02D9423.quest_desc: ["向目标容器中发送流体"]
 	quest.1D3396B1350EC198.quest_desc: ["可存储5种类型的化学品"]
+	quest.1D9768CA15A2EB5B.quest_desc: [
+		"备好硅板 ×2、逻辑处理器 ×1、玻璃板 ×1，存进 ME。用下面的命令新建文件。如果 B 盘放不下，可以把本页两条命令里的 /data 都改成 /home。"
+		"{\"text\":\"nano /data/memory.loom\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"nano /data/memory.loom\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"点下一行复制整份做法。回到编辑器按 Ctrl+V，照第 21 步改装配器号码，按 Ctrl+S 保存，Ctrl+X 退出。"
+		"{\"text\":\"复制整份 1K 内存卡脚本\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"import \\\"std/pattern_provider\\\" as pp\\nimport \\\"std/sequence\\\" as sq\\n\\nfn memoryCard(o: pp.Order) -> Int {\\n    let m = bind(\\\"ip:192.168.0.7\\\").one()\\n    sq.put(m, \\\"alpha\\\", \\\"ae2:printed_silicon\\\", 2)\\n    sq.put(m, \\\"beta\\\", \\\"ae2:logic_processor\\\")\\n    sq.put(m, \\\"alpha\\\", \\\"minecraft:glass_pane\\\")\\n    sq.take(m, \\\"beta\\\", \\\"ifn:memory_card_1k\\\")\\n    return 1\\n}\\n\\nstep publish {\\n    pp.requires(memoryCard, \\\"ae2:printed_silicon\\\", 2)\\n    pp.requires(memoryCard, \\\"ae2:logic_processor\\\", 1)\\n    pp.requires(memoryCard, \\\"minecraft:glass_pane\\\", 1)\\n    pp.provide(\\\"ifn:memory_card_1k\\\", false, memoryCard)\\n}\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"回到命令栏，再复制并执行下一行。"
+		"{\"text\":\"run /data/memory.loom publish\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"run /data/memory.loom publish\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"在 ME 终端订一张 1K 工厂内存卡。取出来插进空卡槽，输入下面这行看总内存有没有变大。"
+		"{\"text\":\"meminfo\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"meminfo\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
+	quest.1D9768CA15A2EB5B.quest_subtitle: "用指南里的现成做法，做一张能插回工厂的卡。"
+	quest.1D9768CA15A2EB5B.title: "选修  工厂给自己做内存卡"
 	quest.1EC4D14806533A21.quest_desc: ["量子的高级版，存储容量为无限"]
 	quest.1ECD1FE2DBD6F928.quest_desc: ["只传电不传频道，子网好帮手"]
 	quest.1F0FC97FC5524D0E.quest_desc: ["快去用无线收发器吧！"]
@@ -313,6 +370,27 @@
 		"each side 任意面"
 	]
 	quest.213DE24A5F3B6471.quest_desc: ["不怎么稳定..."]
+	quest.216B2677A8179048.quest_desc: [
+		"用基本级做出赛特斯级序列装配器，分好四个面，再做&b工厂无线访问终端&r。充好电，放入主网无线访问点的绑定槽。"
+		"戴眼镜看&b工厂路由器&r，记住朝主网那一侧的 WAN 地址。找的是整座工厂，不要填装配器的号码。"
+		"站在无线覆盖范围内，按实际地址改下面的例子。假如路由器显示 10.0.0.15，就在无线终端输入这行。"
+		"{\"text\":\"ssh root@10.0.0.15\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"ssh root@10.0.0.15\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"等提示出现再输入第 18 步设置的工厂密码。登录后试试下面这行。退出远程连接用 exit。"
+		"{\"text\":\"orders\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"orders\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
+	quest.216B2677A8179048.quest_subtitle: "出门也能看看订单做完了没有。"
+	quest.216B2677A8179048.title: "选修  把操作台带在身上"
+	quest.21B0BD1847B17C90.quest_desc: [
+		"右键面板打开黑色终端。点下面的蓝字复制，在终端按 &bCtrl+V&r 粘贴，再按回车。每次执行一行。"
+		"{\"text\":\"kernel\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"kernel\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"看到 &aREADY&r 后，由放置工厂的玩家在本地面板输入下一条命令。等它单独询问时，再设一个只给这座工厂用的密码。"
+		"{\"text\":\"passwd\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"passwd\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"最后检查 B 盘。能列出目录就行，新盘里面可以是空的。"
+		"{\"text\":\"ls /data\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"ls /data\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"{\"text\":\"看到 ROM 或缺盘提示？点这里\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"27148C1597F657A4\"},\"underlined\":true,\"color\":\"yellow\"}"
+	]
+	quest.21B0BD1847B17C90.quest_subtitle: "后面的蓝色命令都填在工厂面板里。"
+	quest.21B0BD1847B17C90.title: "18  第一次开机"
 	quest.222439C45FF0B8AB.title: "流化器 固体混合"
 	quest.224D5309BBBD8E6E.quest_desc: ["作为&n&o&l&1大型集成工作站&r&r&r&r和&n&o&l&1合成子系统&r&r&r&r的冷却剂"]
 	quest.22C5649591A7888C.quest_desc: [
@@ -329,6 +407,14 @@
 	quest.23786A8D05F37E5A.quest_desc: ["在槽位中放入想适配的样板供应器会自动适配成你放的样板供应器"]
 	quest.23AF45170ED3FD10.quest_desc: ["高级的稿子"]
 	quest.23B4283212130B1F.quest_desc: ["需要安装存储矩阵才能使用"]
+	quest.23F7F8D7C2E93D12.quest_desc: [
+		"先扩出一块不挡控制器的空地。用 &e25 块车间地板&r 替换这块区域的工厂地板，墙底下也要换。工厂外沿依然要是完整正方形。"
+		"沿四边砌两格高的屏蔽车间墙壁，四角补齐，共 &e32 块&r。中间留下 3×3 的空间。放一个弱电集成总控装置，紧贴地板或内墙。"
+		"右键总控翻页，找找自己的装配器。以后想查设备的号码和状态，就可以来这里看了。"
+		"继续扩建时，先在总控里插无线范围升级卡，再扩大地板。超出原范围后别直接拔卡。"
+	]
+	quest.23F7F8D7C2E93D12.quest_subtitle: "在厂里找 5×5 的空地，做一个弱电室。"
+	quest.23F7F8D7C2E93D12.title: "选修  搭一间看得见设备的机房"
 	quest.2448D2C1B1D2B062.quest_desc: [
 		"甚至可以突破龙研上限的传输速度，打开过载模式时要在内部放置一个FE存储元件进行缓冲"
 		"(使用它的前提是你的网络里有FE能源"
@@ -336,7 +422,25 @@
 	quest.248739EBE9399CA1.quest_desc: ["从AE网络中自动拉取凛冰溶液到ECO多方块的流体输入仓（除了大型集成工作站）"]
 	quest.24B35022EFE32E46.title: "召唤凋零"
 	quest.25AB711CCCB347A5.quest_desc: ["极少的类型换取大量的容量"]
+	quest.2630803CA76A250C.quest_desc: [
+		"把&b根服务器控制器单元&r当作这套小网的 ME 控制器，接上电源和 ME 线。戴上眼镜看它，应该能读到 &a10.0.0.1&r。"
+		"如果沿用普通 ME 控制器，让这块单元直接贴住控制器的合法空面。&c别用一截线把两台控制器连起来。&r过载控制器先留在原处。"
+		"现在给主网接上刚做的 MEDHCP 服务器。其他设备暂时显示“不能寻址”，做完第 09 步再看。"
+	]
+	quest.2630803CA76A250C.quest_subtitle: "新建练习网时，根服务器自己就能当 ME 控制器。"
+	quest.2630803CA76A250C.title: "07  让主网有个门牌"
 	quest.2683DFC8DFF15EA9.quest_desc: ["这是eco的附属，为eco添加了前期可用的cpu，存储，合成单元"]
+	quest.27148C1597F657A4.quest_desc: [
+		"&c右键只报坐标&r　照着坐标修部件。确认地板是正方形，驱动器和内存槽正面朝外并且无遮挡。"
+		"&c没电或 IFN-1001&r　检查电源是否朝输入仓输出 FE。能打字时执行下面这行，看存电能否涨起来。"
+		"{\"text\":\"power\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"power\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"&eIFN-1101&r　给插槽再插一张工厂内存卡。做插槽时用掉的那张不够启动。"
+		"&eIFN-1201&r　把完整的工厂盘装进 A 槽。只有组件还不行。只有 /data 打不开，就查 B 槽。"
+		"修好会自动重试。面板显示 READY 后，继续第 18 步。"
+		"{\"text\":\"回看控制器两层摆法\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"0AD6890080821BCC\"},\"underlined\":true,\"color\":\"yellow\"}"
+	]
+	quest.27148C1597F657A4.quest_subtitle: "对照面板最上面一行，从上往下查。"
+	quest.27148C1597F657A4.title: "速查  开不了机？"
 	quest.273A0D25522A452D.quest_desc: [
 		"         △"
 		"H₂O == Li"
@@ -380,6 +484,13 @@
 	]
 	quest.27EF0EC02D26BD43.quest_subtitle: "点开编辑模式复制"
 	quest.27EF0EC02D26BD43.title: "赛特斯石英"
+	quest.282B380F3161439C.quest_desc: [
+		"工作台做两次，每次 8 块。等任务检测完 16 块，再铺成 &b4×4 的实心正方形&r，不能只围一圈。"
+		"靠北两排放控制器，南边两排留给自己和装配器。地板北边也留出接线的地方。"
+		"用眼镜看地板，应该显示边长 &a4&r。没认出来就看中间有没有洞，边上有没有多出一格。"
+	]
+	quest.282B380F3161439C.quest_subtitle: "用 16 块工厂地板铺满一个正方形。"
+	quest.282B380F3161439C.title: "11  留一块四乘四的空地"
 	quest.284BBD86ADA8A752.quest_desc: [
 		"模组名称：MC百科搜索（Search on MCMOD）"
 		"{\"text\":\"点击前往MC百科网页\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.mcmod.cn/class/17975.html\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -388,6 +499,13 @@
 	]
 	quest.284BBD86ADA8A752.title: "跳转MC百科介绍"
 	quest.2883A86F8A9D1411.quest_desc: ["无能的发电机..."]
+	quest.28ADC1F2D4E69C3F.quest_desc: [
+		"把装配器接到有电的 ME 线上。右键打开面板，给&b西面分配 α&r，给&e东面分配 β&r。看面板上的东、西，别按自己站的方向猜。"
+		"α 和 β 就是两个开口的名字。等会儿说“从 α 放”，就往西面送。"
+		"在东西两侧各放一个漏斗。按住 Shift 对着机器侧面放，确认两个漏斗的小嘴都朝机器。先留空。"
+	]
+	quest.28ADC1F2D4E69C3F.quest_subtitle: "在工作台做一台基本级序列装配器。"
+	quest.28ADC1F2D4E69C3F.title: "02  给机器开两个口"
 	quest.28EA4015B3DF0ED0.quest_desc: [
 		"咦，怎么掉出来一本笔记?"
 		"&z好像把笔记材料收集好后，把笔记与材料丢在大气电离仪可以举行仪式？"
@@ -398,6 +516,16 @@
 		"机器使用请在机器前面打开面板设置为黑洞模式"
 	]
 	quest.2A02B310D3E9C150.quest_desc: ["7*7*13的涡轮机 配合8矿质块 一台涡轮机就能生成出每tick高达10G的发电量 由于mod一个端口只能输出2.14G 所以需要配合5个能量端口"]
+	quest.2A0C49CD4F2465D5.quest_desc: [
+		"&e搜不到产品&r　确认 ME 终端在显示可合成物品。检查工厂路由器与主网的连接，修改脚本后重新发布。"
+		"&e有产品却开不了工&r　看缺什么原料，主网有没有空闲的合成 CPU。用下面的命令看订单和工厂手里的材料。"
+		"{\"text\":\"orders\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"orders\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"&e接了单却没交货&r　看装配器是否通电、号码是否和文件一致。查成品有没有被旧管道抽走。错料产物要先取走。"
+		"&e断电或换盘后卡住&r　接回原来的网络和盘，恢复供电，先等它继续。已经投进机器的料要在机器里找。"
+		"{\"text\":\"回看机器号码怎么改\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"78F9DF35C79C9162\"},\"underlined\":true,\"color\":\"yellow\"}"
+	]
+	quest.2A0C49CD4F2465D5.quest_subtitle: "先看订单走到哪一步，别急着重复下单。"
+	quest.2A0C49CD4F2465D5.title: "速查  订单没动静？"
 	quest.2A3870D220CDCA23.quest_desc: ["可控制输入物品输入方向的样板供应器，需在高级样板编码器中设置"]
 	quest.2A390E3F6E850E40.quest_desc: ["支持无线传频道，创造频道后闪电科技的机器选择后可以直接无线连接，其他AE机器请搭配无线接收器和过载频率卡使用"]
 	quest.2A54D959FBD4907F.quest_subtitle: "简单的获得混沌碎片方法"
@@ -411,6 +539,13 @@
 		"任何模组及指令的闪电都不是自然闪电，为高压闪电，只有雷雨天气的闪电才是自然闪电，为极高压闪电"
 	]
 	quest.2AF1150D8C3CD81E.quest_subtitle: "在上方放一个避雷针 "
+	quest.2B421FDD7BB9E701.quest_desc: [
+		"做 &e2 张 ME集成工厂内存卡（1K）&r。可以直接在工作台合成。想省红石粉，也可以用刚才的装配器。"
+		"做一张时，依次送入&b α 硅板 ×2&r、&eβ 逻辑处理器 ×1&r、&bα 玻璃板 ×1&r。每步等它做完，最后从&e β 面&r取卡。"
+		"取件管要移到东边。收完第一张再做第二张。两张先放进背包，等任务亮起再用。"
+	]
+	quest.2B421FDD7BB9E701.quest_subtitle: "一张做插槽，一张等开机时插进去。"
+	quest.2B421FDD7BB9E701.title: "12  做两张卡，留一张"
 	quest.2B69E8F2EDE93E48.quest_desc: ["频道管理是什么，我真不熟"]
 	quest.2B8E8FE977C4EAFF.quest_desc: ["无线收发器高级版"]
 	quest.2BDD3970E0EB5B2C.quest_desc: [
@@ -433,6 +568,15 @@
 	quest.2F6CC10420AD657A.quest_desc: ["[\"推荐使用\",{\"text\":\"水晶催化器\",\"color\":\"light_purple\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"ae2lt:crystal_catalyzer\",\"count\":1},\"action\":\"show_item\"}},\"持续生产\"]"]
 	quest.30582775AF23F407.quest_desc: ["可以提高单次处理量(简称提供并行"]
 	quest.30E1CE3268D6F37C.quest_desc: ["送各种各样的石头"]
+	quest.30F2C83A5932725F.quest_desc: [
+		"右键打开主网上的 &bMEDHCP 服务器&r。在“地址池”点“添加”。新建的练习网按下面填。"
+		"{\"text\":\"起始地址   10.0.0.10\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"10.0.0.10\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"{\"text\":\"结束地址   10.0.0.200\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"10.0.0.200\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"点&e保存&r。关掉再打开，确认这一行还在。以后接进来的设备会自动从这段号码里挑一个。"
+		"已有可用的地址池就沿用，不要重复添加。"
+	]
+	quest.30F2C83A5932725F.quest_subtitle: "跟着填两格，就不用给每台机器写号码了。"
+	quest.30F2C83A5932725F.title: "09  以后让它自己发"
 	quest.31338F11A170142B.quest_desc: ["可收集范围内掉落物的me接口"]
 	quest.314E2E2B06FBCA1A.quest_desc: ["把模拟处理器放入水培床模拟后放入"]
 	quest.3207372E15801709.quest_desc: ["脱离手动，自动化生产闪电的机器，可放入闪电坍塌矩阵解锁极高压模式，用高压闪电合成极高压闪电"]
@@ -458,6 +602,15 @@
 	quest.364AFD065377F548.quest_desc: ["小键盘6打开obs性能分析设置"]
 	quest.364AFD065377F548.title: "obs 性能分析"
 	quest.36BC132BCA1C8494.title: "存储子系统通用方块"
+	quest.3783D19DC3B9D29E.quest_desc: [
+		"在基本级装配器上，每块面板按下列顺序各送一件。注意最后两步都走 &bα&r。"
+		"① β 照明面板 → ② α 工厂机壳"
+		"③ β 工程处理器 → ④ α 1K 合成存储器"
+		"⑤ α 工厂程序数据。最后从 α 取出面板。"
+		"重复一次，备好 &e2 块面板和 8 个机壳&r。两块合成存储器都要消耗，给主网接单的 CPU 留在原处。"
+	]
+	quest.3783D19DC3B9D29E.quest_subtitle: "除了已经用掉的机壳，手里还要剩 8 个。"
+	quest.3783D19DC3B9D29E.title: "15  做两块面板"
 	quest.379A082FC0E279EA.quest_desc: ["可以查找具体结构"]
 	quest.382057C9A39B5AD1.quest_desc: ["记得带走无暇的赛特斯水晶母岩，不能直接挖！试试纸箱呢?"]
 	quest.382057C9A39B5AD1.quest_subtitle: "神秘的外星科技"
@@ -497,6 +650,16 @@
 		"放入数据，消耗数据流工作"
 		"加速卡可提高产量"
 	]
+	quest.3C31A7A33A99271F.quest_desc: [
+		"同一台机器，做两次同样的东西。第一回你来喂料，第二回看看工厂能不能自己做完、自己交货。"
+		""
+		"先拿 &e2 个铜锭、2 份红石粉&r。用一半，另一半留给最后一单。整章可以选玩，跟着编号走就行。"
+		"建议单独搭一套小 ME 网络练手，避免家里的机器临时用不了。把鼠标放在 IFN 物品上长按 &bG&r 可以看图。"
+		"做出任务要的东西，先放背包里等它亮起，再装到地上。带勾的步骤做完后，自己点一下勾。"
+		"{\"text\":\"开工前想一次备齐？点这里看清单\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"71B7817C4F43732A\"},\"underlined\":true,\"color\":\"yellow\"}"
+	]
+	quest.3C31A7A33A99271F.quest_subtitle: "第一根亲手做，第二根在 ME 终端点单。"
+	quest.3C31A7A33A99271F.title: "01  两根避雷针"
 	quest.3C9C53241FEF9457.quest_desc: ["便宜的AE发电机"]
 	quest.3D9AE87B6C1CE5B3.quest_desc: ["挖矿小帮手!!!"]
 	quest.3D9D937D29C08F98.quest_desc: ["可存储任意类型，但有槽位限制"]
@@ -583,6 +746,13 @@
 		"{\"text\":\"蜜蜂合成仓\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"02349183B71EFE6D/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.458AA3E486F32323.title: "蜜蜂基础"
+	quest.4595114EE1ED0CB5.quest_desc: [
+		"做出&b网络工程师眼镜&r，先让任务检测到它，再右键戴上。也可以放进生效的头部饰品槽。"
+		"把准星对准有电的设备。稍后你会看到一串像 &e10.0.0.1&r 的数字，界面叫它 IP。把它当成这台机器的门牌号就行。"
+		"现在看不到号码很正常。接下来先把发号要用的东西做好。"
+	]
+	quest.4595114EE1ED0CB5.quest_subtitle: "看一眼机器，就知道它有没有连上。"
+	quest.4595114EE1ED0CB5.title: "04  先戴上眼镜"
 	quest.45CFDEECB7FC565D.quest_desc: ["[ \"为\", { \"text\": \"ECO - 计算子系统\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7B7C4B8CBD04DF66\" } }, \"提供大量字节数\" ]"]
 	quest.461009ECF5369197.quest_desc: ["在机器范围内的AE设备可直接被无线连接，也可使用连接工具配置"]
 	quest.471E94F83A68CC75.quest_desc: ["超小的供应器"]
@@ -658,6 +828,15 @@
 		"放入容量卡与多个供应器，最高可达16页"
 	]
 	quest.509DAD9E5ACC5A15.quest_desc: ["可存储任意63种类型的东西"]
+	quest.50AD278FF207B2E1.quest_desc: [
+		"新主网里，&b10.0.0.1&r 已经是根服务器。我们把 &e10.0.0.2&r 留给发号机。"
+		"① 用 IP 配置模式的网络调配工具，&bShift 右键根服务器&r。填下面的号码并确认。点蓝字可以复制，按 Ctrl+V 粘贴。"
+		"{\"text\":\"10.0.0.2\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"10.0.0.2\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"② 拿着同一把工具，&bShift 右键 MEDHCP 服务器&r。戴眼镜看它，号码应该变成上面这一串。"
+		"已有主网先看号码有没有人用。有正常工作的发号机，保留它原来的号码即可。"
+	]
+	quest.50AD278FF207B2E1.quest_subtitle: "只给 MEDHCP 服务器写一次。"
+	quest.50AD278FF207B2E1.title: "08  给发号机一个号码"
 	quest.50CC6E3E1A34903A.quest_desc: ["极少的类型换取大量的容量"]
 	quest.50D24F1B8E60A492.quest_desc: ["水晶增产前期可以使用反应仓，发展闪电科技后可使用水晶催化器"]
 	quest.50D24F1B8E60A492.title: "水晶增产"
@@ -666,6 +845,14 @@
 		"杀怪物掉肉汤多"
 	]
 	quest.50F005F2F01E840F.quest_desc: ["{image:ftbquests:textures/picture/flyks.png width:200 height:100 align:center}"]
+	quest.51264EBAE2A517F8.quest_desc: [
+		"&b驱动器&r用来插盘。按照 α ME 驱动器、β 工厂机壳、α 石英纤维的顺序投料，从 α 取出。"
+		"先做&b工厂内存方块&r。依次送入 α 1K ME 存储组件、β 工厂机壳、α 硅板 ×2，从 α 取出。再按下一行做&b内存插槽&r。"
+		"α 内存方块 → β 1K 工厂内存卡 → β 石英纤维 → α 工厂机壳。从 α 取出。"
+		"中间&e连续两次走 β&r。另一张内存卡收好，等开机用。"
+	]
+	quest.51264EBAE2A517F8.quest_subtitle: "做一台工厂驱动器和一个内存插槽。"
+	quest.51264EBAE2A517F8.title: "14  给硬盘和内存留位置"
 	quest.515C37917FBD8C00.quest_desc: ["过载机器的核心"]
 	quest.51CC9483A8AABB6B.quest_desc: ["方便地制作刷怪蛋"]
 	quest.523AD6905C3FC836.quest_desc: ["可跨维度传输气体，流体，物品，能量，热量"]
@@ -679,6 +866,7 @@
 	quest.534D1EBA77D786DD.quest_desc: ["[ \"用只能存储一个类型为代价换取极无限的容量，自带压缩功能，可以通过\", { \"text\": \"ECO大宗扩展卡\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C2B9F4BAC4891DD\" } }, \"提高类型\" ]"]
 	quest.538F52EDC8995E15.quest_desc: ["八台满配合成子系统放置合成子系统高能网络交换模块后将拥有&e&l&o无限批量和1Tick完成&r&r&r"]
 	quest.538F52EDC8995E15.title: "&e&n&o无限批量和1Tick完成&r&r&r"
+	quest.539026C4983ED9E5.quest_desc: ["事先声明，此任务是ai生成的大份，如果遇到看不懂的，请查阅guideme。本模组具有一定上手难度，且未必对你的基地发展有帮助，仅适合兴趣玩家。"]
 	quest.54FE42E1AFF92334.quest_desc: [
 		"所有通过反应堆产出的锭在使用燃料注入口输出可以直接输出流体"
 		"反应堆如果开机不工作可以拆掉控制棒重新放置"
@@ -703,6 +891,14 @@
 		"你问我neko是谁?"
 	]
 	quest.580253DBE58C843E.title: "拯救小鱼干危机：猫娘的终极富裕之路"
+	quest.58BB671A1D4B8801.quest_desc: [
+		"回到工厂面板，复制这一行检查一根避雷针的用料。"
+		"{\"text\":\"plan minecraft:lightning_rod 1\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"plan minecraft:lightning_rod 1\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"目标是 &e1 个铜锭和 1 份红石粉&r。缺哪样就往主网补哪样。显示需要 3 个铜锭时，检查主网有没有另一张做避雷针的样板。"
+		"想看得更清楚，可以在第 10 步的小网单独试。第一根还放在箱子里，这样等会儿就知道交回来的是新做的。"
+	]
+	quest.58BB671A1D4B8801.quest_subtitle: "检查用料，不会真的开工。"
+	quest.58BB671A1D4B8801.title: "23  先看看这一单用什么"
 	quest.58CB697D9051741E.quest_desc: [
 		"如果使用mek的东西，请设置上方输入输出，包括能量立方"
 		"NAME \"AE三大石英倍产\""
@@ -817,7 +1013,32 @@
 	quest.603186F01A98F831.quest_desc: ["大量存储&2&o&l用尽的核废料&r&r&r"]
 	quest.60845426317833E6.quest_desc: ["[ \"用只能存储一个类型为代价换取无限的容量，可以通过\", { \"text\": \"ECO大宗扩展卡\", \"underlined\": true, \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C2B9F4BAC4891DD\" } }, \"提高类型\" ]"]
 	quest.60A4AA00EFB979FD.quest_desc: ["来自ECO prototype模组的cpu"]
+	quest.610267E94C21E570.quest_desc: [
+		"用基本级装配器做四个部件。每行从左往右，每步各送一件，等上一步完成再送下一件。成品都从 &bα&r 取。"
+		"&6工厂路由器&r　α 普通 ME 路由器 L3 → β 成型核心 → α 工厂机壳"
+		"&6输入仓&r　α 能源接收器 → β 工厂机壳 → α 破坏核心"
+		"&6输出仓&r　β 能源接收器 → α 工厂机壳 → β 成型核心"
+		"&6工厂 DHCP&r　α MEDHCP 服务器 → β 工厂机壳 → α 石英纤维"
+		"最后用第 06 步多做的那台，外面正在工作的发号机要留着。"
+	]
+	quest.610267E94C21E570.quest_subtitle: "从左到右，接主网、进电、出电、给厂里的机器发号。"
+	quest.610267E94C21E570.title: "13  备齐前排四个部件"
+	quest.613972A621C8284C.quest_desc: [
+		"把第 02 步的装配器搬到地板南侧角落。拆走临时漏斗和抽取管，免得它们把订单的材料或成品拿走。"
+		"用&b工厂线缆&r贴住地板，另一端贴住装配器。别挡住驱动器和内存槽的正面。确认装配器有电，西面是 α，东面是 β。"
+		"在面板执行下面的命令，找到&b基本级序列装配器&r这一行。记下它的号码。找不到就先检查线缆有没有贴到地板和机器。"
+		"{\"text\":\"devices\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"devices\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
+	quest.613972A621C8284C.quest_subtitle: "装配器也要站在工厂地板上。"
+	quest.613972A621C8284C.title: "19  把老伙计搬进来"
 	quest.6152BC4994E8B69B.quest_desc: ["终于不用费劲心力处理&2&o&l用尽核废料&r&r&r"]
+	quest.6167736E5E5BEB91.quest_desc: [
+		"在背包备好 &e9 块工厂地板&r。手持地板，按住 Shift 对准厂房外沿。移动准星，让橙框圈住你想扩建的两条边。"
+		"确认没有挡路的方块，再右键一次。两条边共用一个角，刚好补齐 5×5。"
+		"戴眼镜看地板，边长应该是 &a5&r。想再扩一次可以先算算，从五乘五到六乘六还差几块。"
+	]
+	quest.6167736E5E5BEB91.quest_subtitle: "四乘四变五乘五，只要九块新地板。"
+	quest.6167736E5E5BEB91.title: "选修  给厂房多铺一圈"
 	quest.62101ED0F13B40D2.quest_desc: ["可指定发配物品到机器的哪一面"]
 	quest.6304C602E764BE98.quest_desc: ["不怎么实用..."]
 	quest.63A45F2D0C0E9093.quest_desc: [""]
@@ -855,6 +1076,15 @@
 		"(new page placeholder text)"
 	]
 	quest.6B5FB16D1AD0CF3F.quest_desc: ["AE2扩展的重要机器(可以提供更高效的处理器合成"]
+	quest.6B9296DD776E7ABF.quest_desc: [
+		"在 ME 终端点避雷针，请求合成 &e1 根&r，确认材料后开始。已有库存时，可以切到只显示可合成物品再点它。"
+		"去看一眼装配器。西边进铜锭、东边进红石粉，最后工厂会从西边把成品收走。等 ME 库存多出一根，取出来和箱子里那根放在一起。"
+		"&a两根避雷针，齐了。&r现在只要铜锭和红石粉够用，下次再点单就不用守着机器投料了。"
+		"{\"text\":\"没有交货？点这里看订单\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"2A0C49CD4F2465D5\"},\"underlined\":true,\"color\":\"yellow\"}"
+		"{\"text\":\"下一步，让工厂给自己做内存卡\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"1D9768CA15A2EB5B\"},\"underlined\":true,\"color\":\"yellow\"}"
+	]
+	quest.6B9296DD776E7ABF.quest_subtitle: "这回只碰 ME 终端。"
+	quest.6B9296DD776E7ABF.title: "24  第二根，工厂交货"
 	quest.6BC948EE270AF61D.quest_desc: ["可以存储用尽的核废料等放射性物质，里面的放射性物质会自然衰变消失"]
 	quest.6BC948EE270AF61D.quest_subtitle: "好像有轮椅的放射性抽屉..."
 	quest.6CBA1F67CAE830B3.quest_desc: ["裂变反应堆 使用红石控制可以防止爆炸 准备2个逻辑端口 第一个选择激活 第二个选择高温 每个端口前面放上红石 中间放上转换锁存器 火把一面对着选择激活的逻辑端口"]
@@ -869,9 +1099,25 @@
 		"{\"text\":\"通用机械：人造太阳\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3E0E259679124818/1\"},\"underlined\":true,\"color\":\"aqua\"}"
 	]
 	quest.6E67140DC97159D0.quest_desc: ["堆量吧！"]
+	quest.6E86DC84B35FC684.quest_desc: [
+		"① 往&b西边 α&r 的漏斗放 &e1 个铜锭&r。等这一步走完。"
+		"② 往&e东边 β&r 的漏斗放 &e1 份红石粉&r。等面板提示可以取成品。"
+		"③ 拆掉西边的漏斗，用物品管道从&b西面 α&r 抽到箱子。把机器这一端设为抽取，收下避雷针。先把它留在箱里。"
+		""
+		"如果拿到“莫名其妙的装配产物”，从任意面抽走它，等机器充好电，再检查两边和先后顺序。"
+	]
+	quest.6E86DC84B35FC684.quest_subtitle: "一次只投一种料。等机器停稳再投下一种。"
+	quest.6E86DC84B35FC684.title: "03  第一根，手动做"
 	quest.6E9FE74F85A885ED.quest_desc: ["可爱的小家伙"]
 	quest.6F0ED4277E18CDDE.title: "老实烧矿，很枯燥吧？"
 	quest.6F3A76312FCC2866.quest_desc: ["前期便宜的自动采矿机器 具体操作方法可以去bilibili查找"]
+	quest.6F9C7583E34B3BFC.quest_desc: [
+		"① 在北侧，用 &bME 线&r把主网接到工厂路由器朝外的一面（WAN）。能源输入仓外侧接能输出 FE 的电源。输出仓先留空。"
+		"② 在工作台做两块&b工厂数据存储元件&r。驱动器 A 槽放 1K 启动盘，B 槽放存脚本的盘。B 槽推荐用 4K，只试第一单用 1K 也够。"
+		"③ 把剩下的 &e1K 工厂内存卡&r 插进内存插槽。盘是存文件的，卡是让机器运行的。"
+	]
+	quest.6F9C7583E34B3BFC.quest_subtitle: "主网接路由器，电源接输入仓。"
+	quest.6F9C7583E34B3BFC.title: "17  接线、接电、插盘"
 	quest.6FBADB671BDE63F5.title: "无暇的盈能水晶母岩"
 	quest.6FD791A747111356.quest_desc: ["更厉害的io端口，耗电也很恐怖..."]
 	quest.6FFB3BBFB9E4432B.quest_desc: ["把青氰锭与水放入再处理机得到蓝钚锭"]
@@ -883,6 +1129,16 @@
 	quest.702C3A08BFAC1CA8.quest_desc: ["没有掉落物，自动处死范围内生物获取生命流体"]
 	quest.7138435D12DA8874.quest_desc: [""]
 	quest.718B1B441E1C003B.quest_desc: ["需要安装存储矩阵才能使用"]
+	quest.71B7817C4F43732A.quest_desc: [
+		"&6试机&r　基本级序列装配器、供电、漏斗 ×2、能主动抽取的物品管道和箱子。两次试机共用铜锭 ×2、红石粉 ×2。"
+		"&6主网&r　普通的 ME 线、供电、终端、驱动器、物品存储元件和空闲的合成 CPU。再备根服务器、网络工程师眼镜、网络调配工具和 MEDHCP 服务器。"
+		"&6工厂&r　16 块工厂地板、8 个成品机壳、2 个面板。工厂路由器、输入仓、输出仓、工厂 DHCP 单元、工厂驱动器和内存插槽各一个。"
+		"&6开机&r　另备工厂线缆、FE 电源、2 块工厂盘、1 张开机用工厂内存卡。第 12 步会多做一张给插槽。"
+		"清单按装好时算。拿去做其他部件的材料要另外备。跟着主线时，先让背包里的成品被检测到，再拿去加工或放下。"
+		"{\"text\":\"回到第一步\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"3C31A7A33A99271F\"},\"underlined\":true,\"color\":\"yellow\"}"
+	]
+	quest.71B7817C4F43732A.quest_subtitle: "可以边做边备。把第一根避雷针留在箱子里。"
+	quest.71B7817C4F43732A.title: "速查  开工清单"
 	quest.722DF2A7827247FC.quest_desc: [
 		"把me接口和样板供应器二合一"
 		"(老版的me接口？"
@@ -904,6 +1160,14 @@
 	]
 	quest.7321691864F36321.quest_desc: ["让集成工作站&m强碱&r其他模组"]
 	quest.7321691864F36321.title: "集成工作站升级卡"
+	quest.7415172B13276262.quest_desc: [
+		"在同一套 ME 线上接好&b终端、装着物品存储元件的驱动器、空闲的合成 CPU&r。新建小网可以先用一块 1K 合成存储器当 CPU。"
+		"等几秒，看驱动器是否在线。把留给第二单的 &e1 个铜锭和 1 份红石粉&r 存进 ME 终端。取出铜锭，再放回去。"
+		"这两样留在 ME 里。最后工厂会从这里拿料。"
+		"{\"text\":\"设备有电却不能用？按提示排查\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"7C04721762DCCAFE\"},\"underlined\":true,\"color\":\"yellow\"}"
+	]
+	quest.7415172B13276262.quest_subtitle: "从 ME 终端能取出铜锭，再放回去。"
+	quest.7415172B13276262.title: "10  往仓库放一份料"
 	quest.7445C1883AA821B6.quest_desc: ["专用于存储闪电科技闪电的元件"]
 	quest.7450AB5826EFF47C.quest_desc: [
 		"模组名称：FTB Essentials   简称FTBE"
@@ -934,6 +1198,16 @@
 	quest.781123B9DE542205.quest_desc: ["在合成有用锭后 合成改物品就不用担心速度问题了"]
 	quest.78D522BE01F52B92.quest_desc: ["给一套一般情况下打不坏的钢盔甲。撑到做出强化黑曜石套装，它就完成使命了。"]
 	quest.78F2E1ACAC7BC960.quest_desc: ["硅岩反应堆  输入富硅 富铀燃料可进行发电 输入98/mb发电量可 高达39G  使用水冷生产钋也能达到19G发电"]
+	quest.78F9DF35C79C9162.quest_desc: [
+		"打开刚才的副本，找到带 &bbind&r 的那一行。"
+		"{\"text\":\"nano /data/rod.loom\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"nano /data/rod.loom\"},\"underlined\":true,\"color\":\"aqua\"}"
+		"如果装配器正好是 &a192.168.0.7&r，直接按 &bCtrl+X&r 退出。号码不同就只换掉数字，保留 ip: 和两边的英文引号。"
+		"例如你的装配器是 .9，那一段就写成 &e\"ip:192.168.0.9\"&r。改好按 &bCtrl+S&r 保存，再按 &bCtrl+X&r 退出。"
+		"忘了号码就退出，用下面的命令再看一次。认准装配器，别填主网上那台发号机的号码。"
+		"{\"text\":\"devices\",\"clickEvent\":{\"action\":\"copy_to_clipboard\",\"value\":\"devices\"},\"underlined\":true,\"color\":\"aqua\"}"
+	]
+	quest.78F9DF35C79C9162.quest_subtitle: "把示例里的号码换成第 19 步装配器的号码。"
+	quest.78F9DF35C79C9162.title: "21  最多改一串数字"
 	quest.7943D811D9D6DFEF.quest_desc: ["可存储无限种类型，在本包中也可存储除用尽核废料的放射性物质"]
 	quest.7A67D0694C2F7938.quest_desc: ["AE起步"]
 	quest.7AE64681E0FB6CE1.quest_desc: [
@@ -942,6 +1216,16 @@
 	]
 	quest.7B7C4B8CBD04DF66.quest_desc: ["[\"闪存晶阵最少安装一个，单个计算子系统满配需要安装22个\",{\"text\":\"ECO - CE4 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l4\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE6 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l6\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE9 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l9\",\"count\":1},\"action\":\"show_item\"}},\"样板不包含闪存晶阵\"]"]
 	quest.7BF8EF5D93B2DA8F.title: "核聚变"
+	quest.7C04721762DCCAFE.quest_desc: [
+		"&c设备离线&r　先看有没有电，ME 线有没有接上，线上还有没有空频道。"
+		"&c冲突的协议栈&r　看看根服务器有没有直接接进这套网。两台控制器隔着线连也会出问题。"
+		"&e不能寻址&r　机器没领到号码。主网查发号机自己的号码、地址池和保存按钮。厂内机器查工厂 DHCP 单元和工厂线缆。"
+		"&e寻址被占用&r　两台设备领了同一个号。调配工具选“使用 DHCP 分配 IP”，再 Shift 右键其中一台普通设备。"
+		"&e缺少上行&r　看看工厂路由器朝外的一面有没有接主网，转发槽是否已满。地址池加大也不会增加转发槽。"
+		"{\"text\":\"回看发号机怎么设置\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"50AD278FF207B2E1\"},\"underlined\":true,\"color\":\"yellow\"}"
+	]
+	quest.7C04721762DCCAFE.quest_subtitle: "对准出问题的设备，照着那行提示找。"
+	quest.7C04721762DCCAFE.title: "速查  眼镜在报什么？"
 	quest.7C970D87090989E1.quest_desc: ["使用深度学习制造战利品是个不错的选择 用生物模型右键需要制造战利品的生物  在把生物模型放在模型模拟室升到最高等级 升级到最高等级后就可以把生物模型放在模拟室里面 再把预测矩阵放在模拟室里面 得到预测产物 把预测产物放到战利品制造机就可以产出需要的物品"]
 	quest.7C970D87090989E1.title: "深度学习"
 	quest.7DA3EAFEF3DDA12D.quest_desc: ["在拥有深度学习后 制作出下界之星就简单多了"]
@@ -965,43 +1249,62 @@
 	task.0ED0F2A13A134A8B.title: "实验室玻璃：可替换方块"
 	task.0F04DA2E53095B02.title: "ECO - L9 可拓展存储子系统主机"
 	task.13BB56D0D644686C.title: "注意事项"
+	task.1515F8DCE1DA60F2.title: "新做的卡已经插进工厂"
 	task.171AE4BCA781FE1C.title: "ECO - L6 可拓展存储子系统主机"
 	task.1798F362F7B94CB9.title: "存档备份介绍"
 	task.187379CA572611F1.title: "真的不想搞?"
 	task.1D19C9878782F9D2.title: "朕已阅"
 	task.1E3878C2723D04B5.title: "黄绿色石墨烯"
 	task.1EFF0B01C51BA33F.title: "可替换方块"
+	task.221853B593EFAD69.title: "看到了根服务器的号码"
 	task.23FFBC72D43AB9B0.title: "那我就不客气啦"
 	task.24A5B911E0D1D58D.title: "特殊"
 	task.26045869DE59FE2E.title: "奇奇妙妙样板供应器"
 	task.275D7FD0F43E979F.title: "本模组添加的三个实用元件"
 	task.27DE9D65625CD131.title: "合成，谁才是王道？"
+	task.27E355E6B166F273.title: "这一单原料够用，选中了工厂的做法"
 	task.2A72E0DA3088AD13.title: "普通机器"
+	task.2ADE5DF8243DD7BC.title: "看过清单了"
 	task.2B94FF3C30E212D8.title: "区块加载介绍"
 	task.2BCF93279C411088.title: "注意事项"
 	task.2E1B00D5AFCD5C9E.title: "前期"
 	task.3525AF119C29BF0B.title: "按键绑定介绍"
+	task.39F8F11A283451C0.title: "眼镜显示地板边长至少为 5"
 	task.3AA4893690D322A2.title: "ECO - C6 可拓展计算子系统主机"
 	task.3C815F898049E01E.title: "CPU，超算单元"
+	task.3CD140B284FB6B1C.title: "铜锭能取能放，材料已留在 ME 里"
 	task.3D1E01387C794CE3.title: "神秘农业:第三次工业革命"
+	task.3DD9A67C18B3FC64.title: "找到了开机要检查的地方"
 	task.3DEF9513228AECE2.title: "如何在任务书中搜索"
+	task.3DFD9DE4B9D0F30F.title: "在无线终端看到了本厂订单"
 	task.3ECC1D8D071C3C82.title: "反应堆控制器"
+	task.3EEA53E417EEE51F.title: "我从 ME 里取出了第二根避雷针"
+	task.3F4DDBE4201D5542.title: "顶盖已经拼成完整图案"
 	task.3F86E9DE238518DE.title: "注意事项"
 	task.40B725B911D5C830.title: "注意事项"
 	task.40E0EE52B6A00A2B.title: "赛特斯石英增产"
 	task.422C3476C915FDBF.title: "tweakerge介绍"
 	task.435A9B916E28788D.title: "FTBE指令介绍"
+	task.43C25B29B6E477B6.title: "能看到副本里的铜锭和红石粉"
 	task.45B7BA54A2283741.title: "欢迎游玩新时代科技整合包！"
+	task.4802F37B23241D74.title: "ME 终端里能找到可合成的避雷针"
 	task.49010E1E9AAF4F20.title: "Tips"
 	task.49D0E789CEA62212.title: "tick、TPS与MSPT"
+	task.4B21656696977731.title: "知道该查哪台设备了"
+	task.4FFC5D5A1D4BAF09.title: "文件里的号码与装配器一致"
 	task.51B6AD1F79ED52A5.title: "更多机器"
+	task.5543424E5DC5658E.title: "留好第二份铜锭和红石粉"
 	task.5712880220A1879E.title: "ECO - C9 可拓展计算子系统主机"
+	task.5AAF5E8274793471.title: "在列表里找到了装配器"
 	task.5CD0011B1CD98D8A.title: "RTS建造——前期M柱力！"
 	task.601A8C77E70AEA97.title: "ECO - L4 可拓展存储子系统主机"
 	task.60E0082447696EDB.title: "钻石块：不可替换"
 	task.622F5DFCA2BC1368.title: "无限的存储类型和容量"
 	task.629B5300071AEDC3.title: "恩特罗水晶增产"
+	task.6344B37CE3A9B7C2.title: "箱子里有了第一根避雷针"
 	task.666F84BEDA4C7718.title: "福鲁伊克斯水晶增产"
+	task.680344AF398496FA.title: "能在弱电室看到厂里的设备"
+	task.693D15D70772F5BB.title: "知道去哪里看订单了"
 	task.6C045B61794F0385.title: "你可能需要了解的"
 	task.6D15C0FFE1A3548E.title: "指南针介绍"
 	task.6EB46606A34A9117.title: "大型ECO继承工作站"
@@ -1009,5 +1312,10 @@
 	task.7319EF80FC459E7F.title: "雷霆元件"
 	task.735D913446C8B0A9.title: "ECO - C4 可拓展计算子系统主机"
 	task.75BB826134D2E495.title: "ECO - F9 可拓展合成子系统主机"
+	task.780CFCB14CA9B25C.title: "重新打开后，地址池还在"
+	task.7D04270A8C278668.title: "看到了 READY，能打开 /data"
+	task.7D35F482B3BAE529.title: "两块盘和一张卡都装好了"
+	task.7DB2946FE36B371A.title: "发号机已经有自己的号码"
 	task.7E19924CCA30B2C1.title: "ECO - F4 可拓展合成子系统主机"
+	task.7E7C450C90ABF73A.title: "事先声明"
 }
