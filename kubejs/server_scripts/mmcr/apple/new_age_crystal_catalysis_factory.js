@@ -10,7 +10,8 @@ MMCREvents.server(event => {
         api.anyOfItemPorts(),                  //物品输入输出
         api.anyOfEnergyInput(),                //能量输入
         api.anyOfFluidInput(),                 //流体输入输出
-        api.factoryController(),               //工厂控制器
+        api.factoryController(),     
+        api.parallelControllers()
         ))
         .set('A', api.block('laboratoryblocks:laboratory_glass'))
         .controller('C')
