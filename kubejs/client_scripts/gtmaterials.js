@@ -5,3 +5,7 @@ ItemEvents.modifyTooltips(event=>{
         Text.gray('现在它不是太空无人机了!')
     ])
 })
+ClientEvents.tick(event=>{
+
+    //event.getLevel().getBlockState(new BlockPos(1,1,1));
+})
