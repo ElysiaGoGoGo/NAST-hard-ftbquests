@@ -19,25 +19,11 @@
 		{
 			can_repeat: true
 			icon: {
-				components: {
-					"ftbquests:missing_item": "mmcr:pigmee_blast_furnace_controller"
-				}
-				id: "ftbquests:missing_item"
+				id: "pigmeecraft:pigmee_mentalmath_unit"
 			}
 			id: "1C57CA98316CE3BA"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
-				{
-					id: "20BFED38C4D67913"
-					item: {
-						components: {
-							"ftbquests:missing_item": "mmcr:pigmee_blast_furnace_controller"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
-					type: "item"
-				}
 				{
 					count: 8
 					id: "40413D9CB9F67CC1"
@@ -96,10 +82,19 @@
 					}
 					type: "item"
 				}
+				{
+					id: "17EFA31355BFD63B"
+					item: {
+						count: 1
+						id: "mmcr:pigmee_blast_furnace_controller"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
+				consume_items: true
 				count: 1024L
-				id: "2CFF177DB96321CB"
+				id: "0B44BC45BD3D7C51"
 				item: { count: 1, id: "minecraft:furnace" }
 				type: "item"
 			}]
@@ -163,11 +158,72 @@
 				type: "item"
 			}]
 			tasks: [{
+				consume_items: true
 				id: "3144F179BC47343B"
 				item: { count: 1, id: "minecraft:copper_block" }
 				type: "item"
 			}]
 			x: -0.5d
+			y: -4.5d
+		}
+		{
+			icon: {
+				id: "jdte:basic_time_accelerator"
+			}
+			id: "1BC046D9B480D95D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "035627A3592B9137"
+					item: {
+						count: 1
+						id: "jdte:basic_time_accelerator"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "24365DFADB6482A1"
+					item: {
+						components: {
+							"justdirethings:fluid_container": {
+								amount: 16000
+								id: "justdirethings:time_fluid_source"
+							}
+						}
+						count: 1
+						id: "jdte:big_fluid_tank"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				id: "1544973847F58F78"
+				item: { count: 1, id: "allthemodium:allthemodium_ingot" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			id: "56B29F8387236D47"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				command: "/tiab time add @s 7200"
+				id: "0302D9D2236EE923"
+				permission_level: 4
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "57201A6567621BC0"
+				item: { count: 1, id: "allthemodium:unobtainium_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
 			y: -4.5d
 		}
 	]

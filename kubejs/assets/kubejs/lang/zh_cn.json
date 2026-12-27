@@ -6,5 +6,6 @@
     "fluid.kubejs.concentrated_data_corrosion_liquid": "浓缩数蚀液",
     "block.kubejs.concentrated_data_corrosion_liquid": "浓缩数蚀液",
     "fluid.kubejs.flowing_concentrated_data_corrosion_liquid": "浓缩数蚀液",
-    "item.kubejs.concentrated_data_corrosion_liquid_bucket": "浓缩数蚀液桶"
+    "item.kubejs.concentrated_data_corrosion_liquid_bucket": "浓缩数蚀液桶",
+    "research.kubejs.time_budding":"时间之潮汐"
 }
